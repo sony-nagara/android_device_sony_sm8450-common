@@ -564,9 +564,11 @@ vendor/lib64/hw/vendor.qti.esepowermanager@1.1-impl.so
 vendor/lib64/vendor.qti.esepowermanager@1.0.so
 vendor/lib64/vendor.qti.esepowermanager@1.1.so
 
+# eUICC - from pdx268 - 74.1.A.2.42
+product/priv-app/EuiccGoogle/EuiccGoogle.apk;PRESIGNED|37d9b2566b3c4d08876744340700fe55132626db
+
 # eUICC
 product/etc/permissions/jp.co.sony.mc.euiccmemoryreset.xml
-product/priv-app/EuiccGoogle/EuiccGoogle.apk;PRESIGNED
 product/priv-app/EuiccMemoryReset/EuiccMemoryReset.apk;PRESIGNED
 
 # ExtLight
